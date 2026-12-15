@@ -4,6 +4,22 @@
 
 Yerçekimi, kendi gök cisimlerini tasarlayabileceğin, Newton fiziğiyle çalışan sistemler kurabileceğin ve onları üç boyutlu olarak gözlemleyebileceğin bir Windows uygulamasıdır.
 
+## Ekran görüntüleri
+
+Uygulamanın görsel dili; sinematik ölçek, fiziksel yörüngeler ve üretilebilir gezegen materyalleri üzerine kuruludur.
+
+| Güneş sistemi | Gezegen stüdyosu |
+|---|---|
+| ![Güneş sistemi](Release/Screenshots/01-gunes-sistemi.png) | ![Gezegen stüdyosu](Release/Screenshots/02-gezegen-studyosu.png) |
+
+| Kütleçekimi alanı | Kara delik sinematiği |
+|---|---|
+| ![Kütleçekimi alanı](Release/Screenshots/03-kutlecekimi-alani.png) | ![Kara delik sinematiği](Release/Screenshots/04-kara-delik-sinematik.png) |
+
+| Çarpışma simülasyonu | Dünya yakın planı |
+|---|---|
+| ![Çarpışma simülasyonu](Release/Screenshots/05-carpisma.png) | ![Dünya yakın planı](Release/Screenshots/06-dunya-yakin.png) |
+
 ## Başlatma
 
 Masaüstündeki **Yerçekimi** kısayolunu veya [Release/Yerçekimi.exe](Release/Yerçekimi.exe) dosyasını aç. Uygulama Windows 11 x64, Microsoft Edge WebView2 Runtime ve WebGL2 destekli bir grafik sürücüsü kullanır. Grafik motoru, yazı tipleri ve bütün görsel ve ses varlıkları uygulamayla birlikte gelir. WebView2 bilgisayarda kurulduktan sonra internet bağlantısı gerekmez.
